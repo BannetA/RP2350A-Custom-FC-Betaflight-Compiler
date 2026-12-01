@@ -2,12 +2,12 @@ cd "$HOME"
 
 TAG="2026.6.2"
 BOARD="XIAOGY"
-FOLDER="/mnt/c/Users/Alper Kaan/Desktop"
+FOLDER="/mnt/c/Users/xxxx/Desktop"
 REPO="https://github.com/betaflight/betaflight.git"
 BUILD_DIR="$HOME/betaflight_build"
 
 if [ ! -f "$FOLDER/config.h" ] || [ ! -f "$FOLDER/config.mk" ] || [ ! -f "$FOLDER/pico_flash_mem.ld" ]; then
-  echo "Hata: masaustunde config.h, config.mk veya pico_flash_mem.ld eksik!"
+  echo "Error: config.h, config.mk or pico_flash_mem.ld missing!"
 else
   rm -rf "$BUILD_DIR"
   git clone --depth 1 --branch "$TAG" "$REPO" "$BUILD_DIR"
